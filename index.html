@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rehan | Portfolio</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body>
+
+<nav class="navbar">
+  <div class="nav-container">
+    <span class="logo">Rehan</span>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+  <main class="wrapper">
+
+    <header class="hero hero-animate">
+      <span class="badge">Self-Taught Developer</span>
+      <h1>Rehantera</h1>
+      <p>
+        I build clean, functional projects with a strong focus on problem solving
+        and creative thinking.
+      </p>
+    </header>
+
+    <section class="about reveal">
+      <h2>About</h2>
+      <p>
+        I enjoy turning ideas into real projects. I focus on clean code,
+        logical problem solving, and continuous learning.
+      </p>
+    </section>
+
+    <section class="skills reveal" id="skills">
+  <h2>Skills</h2>
+
+  <div class="skills-group">
+    <span class="skill-tag">HTML</span>
+    <span class="skill-tag">CSS</span>
+    <span class="skill-tag">JavaScript</span>
+    <span class="skill-tag">Responsive Design</span>
+    <span class="skill-tag">DOM Manipulation</span>
+    <span class="skill-tag">Git & GitHub</span>
+  </div>
+</section>
+
+    <section class="projects">
+      <h2>Projects</h2>
+
+      <div class="project-grid">
+
+  <div class="project-card reveal-card"
+       data-title="Personal Website"
+       data-desc="Personal branding website built with clean HTML and CSS, focusing on layout, typography, and responsiveness."
+       data-tech="HTML • CSS"
+       data-github="https://github.com/username/project"
+       data-demo="#">
+       
+    <h3>Personal Website</h3>
+    <p>Personal branding website using HTML & CSS.</p>
+  </div>
+
+        <div class="project-card reveal-card">
+          <h3>Landing Page</h3>
+          <p>Simple landing page with animations.</p>
+        </div>
+
+        <div class="project-card reveal-card">
+          <h3>Coming Soon</h3>
+          <p>More projects will be added.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="journey reveal">
+  <h2>Journey</h2>
+
+  <ul class="journey-list">
+    <li>
+      <span>2024</span>
+      <p>Started learning HTML & CSS and building simple layouts.</p>
+    </li>
+
+    <li>
+      <span>2025</span>
+      <p>Focused on JavaScript, animations, and interactive UI.</p>
+    </li>
+
+    <li>
+      <span>Now</span>
+      <p>Building real projects and improving problem-solving skills.</p>
+    </li>
+  </ul>
+</section>
+
+    <section class="contact reveal" id="contact">
+  <h2>Contact</h2>
+  <p>
+    Interested in working together or have a question?
+    Feel free to reach out.
+  </p>
+
+  <a href="mailto:rehansyahp07@email.com" class="contact-btn">
+    Contact Me
+  </a>
+</section>
+
+   <div class="modal" id="projectModal">
+  <div class="modal-content" tabindex="-1">
+    <span class="modal-close" id="modalClose">&times;</span>
+
+    <h3 id="modalTitle"></h3>
+    <p id="modalDesc"></p>
+
+    <p class="modal-tech" id="modalTech"></p>
+
+    <div class="modal-links">
+      <a href="#" target="_blank" id="modalGithub">GitHub</a>
+      <a href="#" target="_blank" id="modalDemo">Live Demo</a>
+    </div>
+  </div>
+</div>
+
+  </main>
+
+  <footer class="footer">
+  <p>
+    © 2026 Rehantera — Self-Taught Developer
+  </p>
+</footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
